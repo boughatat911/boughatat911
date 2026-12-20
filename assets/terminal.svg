@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Terminal window: Naoufal Bougrine, software engineer, backend and systems">
+  <rect x="1" y="1" width="1198" height="478" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M2 54h1196" stroke="#30363d" stroke-width="2"/>
+  <circle cx="34" cy="28" r="8" fill="#ff5f57"/><circle cx="60" cy="28" r="8" fill="#febc2e"/><circle cx="86" cy="28" r="8" fill="#28c840"/>
+  <text x="600" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="#9198a1">naoufal@1337: ~</text>
+  <text x="44" y="108" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24"><tspan fill="#3fb950">naoufal@1337</tspan><tspan fill="#9198a1">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#9198a1">$ </tspan><tspan fill="#f0f3f6">whoami</tspan></text>
+  <text x="44" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="38" font-weight="700" fill="#f0f3f6">Naoufal Bougrine</text>
+  <text x="44" y="194" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24"><tspan fill="#9198a1">Software engineer · backend and systems</tspan></text>
+  <text x="44" y="252" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24"><tspan fill="#3fb950">naoufal@1337</tspan><tspan fill="#9198a1">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#9198a1">$ </tspan><tspan fill="#f0f3f6">cat focus.txt</tspan></text>
+  <text x="44" y="290" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24"><tspan fill="#f0f3f6">TypeScript · C · C++ · 1337 (42 Network), Khouribga</tspan></text>
+  <text x="44" y="348" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24"><tspan fill="#3fb950">naoufal@1337</tspan><tspan fill="#9198a1">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#9198a1">$ </tspan><tspan fill="#f0f3f6">ls projects/</tspan></text>
+  <text x="44" y="386" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24"><tspan fill="#79c0ff">SellerFlow/  ft_irc/  minishell/  inception/  push_swap/</tspan></text>
+  <text x="44" y="444" xml:space="preserve" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24"><tspan fill="#3fb950">naoufal@1337</tspan><tspan fill="#9198a1">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#9198a1">$ </tspan><tspan fill="#f0f3f6"></tspan></text>
+  <rect x="276" y="424" width="13" height="26" fill="#f0f3f6">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
