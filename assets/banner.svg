@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Naoufal Bougrine, software engineer. From the system call to the checkout.">
+  <rect width="1200" height="400" rx="20" fill="#0a0a0a"/>
+  <path d="M84 56 64 72l20 16M118 56l20 16-20 16M108 50 94 94" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="162" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#b5b5b5">Naoufal Bougrine · Software engineer</text>
+  <text x="62" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">From the system call to the checkout.</text>
+  <text x="64" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" fill="#b5b5b5">Backend and systems · TypeScript, C and C++ · 1337 (42 Network)</text>
+  <rect x="64" y="268" width="240" height="84" rx="12" fill="#141414" stroke="#2e2e2e"/>
+  <text x="84" y="304" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#ffffff">fork()</text>
+  <text x="84" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#9a9a9a">Minishell</text>
+  <path d="M312 310h16m-6-6 6 6-6 6" fill="none" stroke="#6b6b6b" stroke-width="2"/>
+  <rect x="336" y="268" width="240" height="84" rx="12" fill="#141414" stroke="#2e2e2e"/>
+  <text x="356" y="304" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#ffffff">poll()</text>
+  <text x="356" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#9a9a9a">ft_irc</text>
+  <path d="M584 310h16m-6-6 6 6-6 6" fill="none" stroke="#6b6b6b" stroke-width="2"/>
+  <rect x="608" y="268" width="240" height="84" rx="12" fill="#141414" stroke="#2e2e2e"/>
+  <text x="628" y="304" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#ffffff">docker compose up</text>
+  <text x="628" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#9a9a9a">Inception</text>
+  <path d="M856 310h16m-6-6 6 6-6 6" fill="none" stroke="#6b6b6b" stroke-width="2"/>
+  <rect x="880" y="268" width="240" height="84" rx="12" fill="#141414" stroke="#2e2e2e"/>
+  <text x="900" y="304" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#ffffff">COMMIT</text>
+  <text x="900" y="332" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#9a9a9a">SellerFlow</text>
+</svg>
